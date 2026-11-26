@@ -25,6 +25,7 @@ Public APK downloads and checksums for Instaliio. No application source code.
 - **Offline Unlock / Master Codes + Urdu Voice Alerts**.
 
 ### Checksums (`Instaliio-Customer-Release.apk`):
-- **APK File HEX SHA-256**: `44c361a216e500c9c01b2c74dc256cb66377fdd55d119f777a9826d9ed8f1c06`
-- **APK File Base64 URL-Safe (No Padding)**: `RMNhohblAMnAGyx03CVstmN3_dVdEZ93epgm2e2PHAY`
+- **Architecture**: Universal (`arm64-v8a` + `armeabi-v7a`)
+- **APK File HEX SHA-256**: `d306ec164adc6ceeb3195f15cd6a52e33a7ed59e7aa9e248a34464dd244da0c2`
+- **APK File Base64 URL-Safe (No Padding)**: `0wbsFkrcbO6zGV8VzWpS4zp-1Z56qeJIo0Rk3SRNoMI`
 - **Signing Certificate SHA-256 (`PROVISIONING_DEVICE_ADMIN_SIGNATURE_CHECKSUM`)**: `yWNhp9yj0RwBPlWi1ikI8ouWjFCx1uVBusy8i62By8A` (`c96361a7dca3d11c013e55a2d62908f28b968c50b1d6e541baccbc8bad81cbc0`)
