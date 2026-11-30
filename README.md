@@ -22,10 +22,14 @@ Public APK downloads and checksums for Instaliio. No application source code.
 - **APK v2 Signature Scheme**: Verified by `apksigner` for Android Enterprise 6-tap QR setup compatibility.
 - **Direct Shop Owner Call & Emergency Dialer**: Confirmation dialog for shop calls and in-app emergency keypad.
 - **In-App Wi-Fi Settings Panel**: Network panel whitelisted in LockTask mode.
+- **Direct Boot & Fast-Boot Power-On Support**: `LOCKED_BOOT_COMPLETED` direct-boot persistence and `QUICKBOOT_POWERON` triggers.
+- **Camera Hardware Kill during Lock**: Real-time `setCameraDisabled(true)` blocking double-tap power button camera bypass.
+- **Modern Root & Tamper Detection**: Deep detection for Magisk, KernelSU, APatch binaries and overlay mounts with instant tamper reporting.
+- **Mock GPS / Fake Location Block**: Rejection of spoofed coordinates with `MOCK_LOCATION_DETECTED` tamper dispatch.
 - **Offline Unlock / Master Codes + Urdu Voice Alerts**.
 
 ### Checksums (`Instaliio-Customer-Release.apk`):
 - **Architecture**: Universal (`arm64-v8a` + `armeabi-v7a`)
-- **APK File HEX SHA-256**: `d306ec164adc6ceeb3195f15cd6a52e33a7ed59e7aa9e248a34464dd244da0c2`
-- **APK File Base64 URL-Safe (No Padding)**: `0wbsFkrcbO6zGV8VzWpS4zp-1Z56qeJIo0Rk3SRNoMI`
+- **APK File HEX SHA-256**: `0a634d76b290dc61fba77a69ab220a586b4193225176d405a5377af6463a88c6`
+- **APK File Base64 URL-Safe (No Padding)**: `CmNNdrKQ3GH7p3ppqyIKWGtBkyJRdtQFpTd69kY6iMY`
 - **Signing Certificate SHA-256 (`PROVISIONING_DEVICE_ADMIN_SIGNATURE_CHECKSUM`)**: `yWNhp9yj0RwBPlWi1ikI8ouWjFCx1uVBusy8i62By8A` (`c96361a7dca3d11c013e55a2d62908f28b968c50b1d6e541baccbc8bad81cbc0`)
