@@ -30,6 +30,6 @@ Public APK downloads and checksums for Instaliio. No application source code.
 
 ### Checksums (`Instaliio-Customer-Release.apk`):
 - **Architecture**: Universal (`arm64-v8a` + `armeabi-v7a`)
-- **APK File HEX SHA-256**: `0a634d76b290dc61fba77a69ab220a586b4193225176d405a5377af6463a88c6`
-- **APK File Base64 URL-Safe (No Padding)**: `CmNNdrKQ3GH7p3ppqyIKWGtBkyJRdtQFpTd69kY6iMY`
+- **APK File HEX SHA-256**: `d3237c86b845f4281d661212a76deb68173a16ac268fa7d31c3410c825704017`
+- **APK File Base64 URL-Safe (No Padding)**: `0yN8hrhF9CgdZhISp23raBc6Fqwmj6fTHDQQyCVwQBc`
 - **Signing Certificate SHA-256 (`PROVISIONING_DEVICE_ADMIN_SIGNATURE_CHECKSUM`)**: `yWNhp9yj0RwBPlWi1ikI8ouWjFCx1uVBusy8i62By8A` (`c96361a7dca3d11c013e55a2d62908f28b968c50b1d6e541baccbc8bad81cbc0`)
